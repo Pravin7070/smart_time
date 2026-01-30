@@ -13,7 +13,7 @@ function Login() {
   const handleAuth = async () => {
     const endpoint = isRegister ? 'register' : 'login';
     try {
-      const res = await axios.post(`http://localhost:5000/api/${endpoint}`, { 
+      const res = await axios.post(`${process.env.REACT_APP_PORT}/api/${endpoint}`, { 
         email: email, 
         password: password,
         department: isRegister ? dept : undefined 
